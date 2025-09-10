@@ -1,0 +1,169 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background: #f5f5f5 url("cr2.jpeg") no-repeat center top;
+  background-size: cover;
+  color: #222;
+  line-height: 1.6;
+  text-align: center;
+
+  /* Center content horizontally */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; 
+}
+
+/* Header */
+header {
+  width: 100%;
+}
+
+header h1 {
+  background-color: black;
+  color: rgb(211, 37, 95);
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+}
+
+header h1:hover {
+  color: rgb(123, 251, 3);
+  font-size: 32px;
+  background-color: rgb(7, 1, 5);
+}
+
+/* Navbar */
+.navi {
+  background-color: antiquewhite;
+  padding: 12px;
+  text-align: center;
+  position: sticky;
+  top: 55px;
+  z-index: 999;
+}
+
+.navi a {
+  margin: 0 15px;
+  color: black;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navi a:hover {
+  color: rgb(41, 138, 154);
+  text-decoration: underline;
+}
+
+/* Section */
+section {
+  width: 90%;
+  max-width: 800px;
+  padding: 25px;
+  margin: 25px auto;
+  background: rgba(255,255,255,0.95);
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+section:hover {
+  transform: scale(1.01);
+  box-shadow: 0 5px 14px rgba(0,0,0,0.25);
+}
+
+/* Profile Card */
+.profile-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px;
+  text-align: left;
+  flex-wrap: wrap;
+}
+
+.profile-img img {
+  height: 160px;
+  width: 160px;
+  border-radius: 50%;
+  border: 4px solid rgb(41, 138, 154);
+  transition: transform 0.3s;
+}
+
+.profile-img img:hover {
+  transform: rotate(3deg) scale(1.05);
+}
+
+.profile-info {
+  max-width: 500px;
+}
+
+.profile-info h3 {
+  color: rgb(41, 138, 154);
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.profile-info p {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* Footer */
+footer {
+  width: 100%;
+  text-align: center;
+  background-color: black;
+  color: aqua;
+  padding: 12px;
+  margin-top: 30px;
+  transition: color 0.3s;
+}
+
+footer:hover {
+  color: rgb(123, 251, 3);
+}
+
+/* Social Icons */
+.social-icons {
+  margin-top: 12px;
+}
+
+.social-icons a {
+  margin: 0 12px;
+  font-size: 26px;
+  color: aqua;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: rgb(123, 251, 3);
+  transform: scale(1.15);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-info {
+    max-width: 100%;
+  }
+}
